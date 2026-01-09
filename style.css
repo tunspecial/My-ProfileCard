@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Quicksand:wght@300..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    background-color: #DFF555;
+    color: #ebece9;
+    font-family: "Quicksand", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+section {
+    width: 32rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0px 10px 20px -10px rgb(5, 5, 3);
+}
+
+.personal {
+    background-color: #92a512;
+    padding: 2.3rem 0 2.3rem 0;
+}
+
+.personal img {
+    width: 12rem;
+    border-radius: 100%;
+    border: 0.3rem solid gold;
+    display: block;
+    margin: auto;
+}
+
+.personal .pro {
+    background-color: gold;
+    color: blueviolet;
+    /* border: 1px solid gold; */
+    border-radius: 0.3rem;
+    font-size: 1.4rem;
+    padding: 0.1rem 0.7rem;
+    position: absolute;
+    top: 1.5rem;
+    left: 2rem;
+}
+
+.personal .name {
+    margin-top: 1.3rem;
+    text-align: center;
+}
+
+.personal .country {
+    text-align: center;
+    font-size: 1.3rem;
+    margin: 0.2rem;
+}
+
+.personal .stack {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-top: 2.5rem;
+}
+
+.personal .button {
+    text-align: center;
+    margin: 1rem;
+}
+
+.personal button {
+    border: 1px solid goldenrod;
+    padding: 0.8rem 1.8rem;
+    border-radius: 0.3rem;
+    font-size: 1.3rem;
+}
+
+.personal button:hover {
+    cursor: pointer;
+}
+
+.personal button.primary {
+    background-color: goldenrod;
+    color: rgb(73, 66, 26);
+    margin-right: 0.5rem;
+}
+
+.personal button.secondary {
+    background-color: transparent;
+    color: rgb(238, 201, 114);
+    margin-left: 0.5rem;
+}
+
+.social {
+    text-align: center;
+}
+
+.social i {
+    font-size: 1.7rem;
+    margin: 1rem 0.4rem;
+
+}
+
+.fa-linkedin:hover {
+    color: #087FB8;
+}
+
+.fa-facebook:hover {
+    color: #106AFE;
+}
+
+.fa-github:hover {
+    color: #08BED6;
+}
+
+.skills {
+    background-color: #6f7e10;
+    padding: 1.5rem 1.1rem;
+}
+
+.skills h2 {
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.skills ul li {
+    display: inline-block;
+    font-size: 1.2rem;
+    border: 0.2rem solid goldenrod;
+    border-radius: 0.2rem;
+    padding: 0.4rem;
+    margin: 0.2rem 0.1rem;
+
+}
